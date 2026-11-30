@@ -1,6 +1,6 @@
 {
- "at": "2026-11-30T08:02+08:00",
- "mode": "daily",
+ "at": "2026-11-30T08:03+08:00",
+ "mode": "alert",
  "auto": true,
  "fares": 548,
  "transfer_fares": 237,
@@ -20,12 +20,10 @@
  },
  "business_fares": 2,
  "ranked": 25,
- "pushed": 10,
+ "pushed": 0,
  "business_errors": 0,
- "holiday_picks": 3,
+ "holiday_picks": 0,
  "errors": [
   "RSS www.secretflying.com: The read operation timed out"
- ],
- "line_sent": true,
- "line_format": "flex"
+ ]
 }
