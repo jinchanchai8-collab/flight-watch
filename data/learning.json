@@ -96,5 +96,13 @@
    "normal": 1
   }
  },
- "candidates": []
+ "candidates": [
+  {
+   "trip": "TPE-HAN|2027-01-04|2027-01-09",
+   "price": 7083,
+   "base": 17714,
+   "depart": "2027-01-04",
+   "first": "2026-12-03"
+  }
+ ]
 }
