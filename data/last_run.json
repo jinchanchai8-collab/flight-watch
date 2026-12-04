@@ -1,8 +1,8 @@
 {
- "at": "2026-12-04T12:00+08:00",
+ "at": "2026-12-04T14:00+08:00",
  "mode": "alert",
  "auto": true,
- "fares": 600,
+ "fares": 602,
  "transfer_fares": 266,
  "transfer_feasible": 7,
  "transfer_pushed": 0,
@@ -10,9 +10,9 @@
  "transfer_extra_hours": {
   "no_duration": 0,
   "under_0h": 5,
-  "0-1h": 66,
-  "1-2h": 100,
-  "2-3h": 58,
+  "0-1h": 67,
+  "1-2h": 101,
+  "2-3h": 56,
   "3-5h": 35,
   "5-8h": 1,
   "8-12h": 1,
