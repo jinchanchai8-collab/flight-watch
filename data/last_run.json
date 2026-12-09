@@ -1,8 +1,8 @@
 {
- "at": "2026-12-09T18:01+08:00",
+ "at": "2026-12-09T20:01+08:00",
  "mode": "alert",
  "auto": true,
- "fares": 527,
+ "fares": 525,
  "transfer_fares": 228,
  "transfer_feasible": 5,
  "transfer_pushed": 0,
