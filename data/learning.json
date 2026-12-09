@@ -1,9 +1,9 @@
 {
  "routes": {
   "TPE-HAN": {
-   "cut": 0.48,
+   "cut": 0.53,
    "real": 1,
-   "normal": 1
+   "normal": 2
   },
   "TPE-TYO": {
    "cut": 0.6,
@@ -97,13 +97,6 @@
   }
  },
  "candidates": [
-  {
-   "trip": "TPE-HAN|2027-01-04|2027-01-08",
-   "price": 6620,
-   "base": 17714,
-   "depart": "2027-01-04",
-   "first": "2026-12-06"
-  },
   {
    "trip": "TPE-PQC|2027-01-07|2027-01-11",
    "price": 6563,
