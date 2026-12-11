@@ -11,9 +11,9 @@
    "normal": 3
   },
   "TPE-PQC": {
-   "cut": 0.56,
+   "cut": 0.61,
    "real": 2,
-   "normal": 3
+   "normal": 4
   },
   "TPE-SEL": {
    "cut": 0.5,
@@ -97,13 +97,6 @@
   }
  },
  "candidates": [
-  {
-   "trip": "TPE-PQC|2027-01-07|2027-01-11",
-   "price": 6563,
-   "base": 23235,
-   "depart": "2027-01-07",
-   "first": "2026-12-09"
-  },
   {
    "trip": "TPE-SGN|2027-01-01|2027-01-08",
    "price": 6247,
