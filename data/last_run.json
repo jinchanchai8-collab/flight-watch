@@ -1,9 +1,9 @@
 {
- "at": "2026-12-12T22:00+08:00",
+ "at": "2026-12-13T00:03+08:00",
  "mode": "alert",
  "auto": true,
- "fares": 482,
- "transfer_fares": 221,
+ "fares": 358,
+ "transfer_fares": 217,
  "transfer_feasible": 10,
  "transfer_pushed": 0,
  "transfer_ranked": 0,
@@ -11,7 +11,7 @@
   "no_duration": 0,
   "under_0h": 1,
   "0-1h": 37,
-  "1-2h": 102,
+  "1-2h": 98,
   "2-3h": 60,
   "3-5h": 20,
   "5-8h": 1,
@@ -19,11 +19,13 @@
   "over_12h": 0
  },
  "business_fares": 2,
- "ranked": 20,
+ "ranked": 15,
  "pushed": 0,
  "business_errors": 0,
  "holiday_picks": 0,
  "errors": [
+  "Travelpayouts TPE 2026-12: The read operation timed out",
+  "Travelpayouts TPE 2027-01: The read operation timed out",
   "RSS www.secretflying.com: not well-formed (invalid token): line 9, column 42"
  ]
 }
