@@ -1,8 +1,8 @@
 {
  "routes": {
   "TPE-HAN": {
-   "cut": 0.53,
-   "real": 1,
+   "cut": 0.51,
+   "real": 2,
    "normal": 2
   },
   "TPE-TYO": {
@@ -11,9 +11,9 @@
    "normal": 3
   },
   "TPE-PQC": {
-   "cut": 0.61,
+   "cut": 0.66,
    "real": 2,
-   "normal": 4
+   "normal": 5
   },
   "TPE-SEL": {
    "cut": 0.5,
@@ -98,25 +98,11 @@
  },
  "candidates": [
   {
-   "trip": "TPE-PQC|2027-01-09|2027-01-14",
-   "price": 5429,
-   "base": 14303,
-   "depart": "2027-01-09",
-   "first": "2026-12-13"
-  },
-  {
    "trip": "TPE-SEL|2027-04-13|2027-04-17",
    "price": 5864,
    "base": 12834,
    "depart": "2027-04-13",
    "first": "2026-12-14"
-  },
-  {
-   "trip": "TPE-HAN|2027-01-04|2027-01-08",
-   "price": 6098,
-   "base": 16436,
-   "depart": "2027-01-04",
-   "first": "2026-12-15"
   }
  ]
 }
