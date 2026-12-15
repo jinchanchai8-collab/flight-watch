@@ -1,8 +1,8 @@
 {
- "at": "2026-12-16T03:25+08:00",
- "mode": "daily",
+ "at": "2026-12-16T04:00+08:00",
+ "mode": "alert",
  "auto": true,
- "fares": 471,
+ "fares": 472,
  "transfer_fares": 220,
  "transfer_feasible": 11,
  "transfer_pushed": 0,
@@ -20,12 +20,10 @@
  },
  "business_fares": 0,
  "ranked": 21,
- "pushed": 12,
+ "pushed": 0,
  "business_errors": 0,
- "holiday_picks": 2,
+ "holiday_picks": 0,
  "errors": [
   "RSS www.secretflying.com: not well-formed (invalid token): line 9, column 42"
- ],
- "line_sent": true,
- "line_format": "flex"
+ ]
 }
