@@ -1,9 +1,9 @@
 {
- "at": "2026-12-17T04:00+08:00",
+ "at": "2026-12-17T06:00+08:00",
  "mode": "alert",
  "auto": true,
  "fares": 478,
- "transfer_fares": 221,
+ "transfer_fares": 220,
  "transfer_feasible": 10,
  "transfer_pushed": 0,
  "transfer_ranked": 0,
@@ -11,7 +11,7 @@
   "no_duration": 0,
   "under_0h": 0,
   "0-1h": 41,
-  "1-2h": 80,
+  "1-2h": 79,
   "2-3h": 81,
   "3-5h": 18,
   "5-8h": 1,
@@ -19,8 +19,8 @@
   "over_12h": 0
  },
  "business_fares": 0,
- "ranked": 20,
- "pushed": 1,
+ "ranked": 21,
+ "pushed": 2,
  "business_errors": 0,
  "holiday_picks": 0,
  "errors": [
