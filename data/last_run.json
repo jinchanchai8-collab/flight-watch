@@ -1,9 +1,9 @@
 {
- "at": "2026-12-16T06:01+08:00",
+ "at": "2026-12-16T08:02+08:00",
  "mode": "alert",
  "auto": true,
- "fares": 475,
- "transfer_fares": 221,
+ "fares": 476,
+ "transfer_fares": 223,
  "transfer_feasible": 11,
  "transfer_pushed": 0,
  "transfer_ranked": 0,
@@ -12,8 +12,8 @@
   "under_0h": 0,
   "0-1h": 41,
   "1-2h": 85,
-  "2-3h": 74,
-  "3-5h": 20,
+  "2-3h": 75,
+  "3-5h": 21,
   "5-8h": 1,
   "8-12h": 0,
   "over_12h": 0
@@ -24,6 +24,6 @@
  "business_errors": 0,
  "holiday_picks": 0,
  "errors": [
-  "RSS www.secretflying.com: The read operation timed out"
+  "RSS www.secretflying.com: not well-formed (invalid token): line 9, column 42"
  ]
 }
