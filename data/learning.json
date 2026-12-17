@@ -16,9 +16,9 @@
    "normal": 5
   },
   "TPE-SEL": {
-   "cut": 0.5,
+   "cut": 0.55,
    "real": 0,
-   "normal": 1
+   "normal": 2
   },
   "TPE-SGN": {
    "cut": 0.53,
@@ -97,13 +97,6 @@
   }
  },
  "candidates": [
-  {
-   "trip": "TPE-SEL|2027-04-13|2027-04-17",
-   "price": 5864,
-   "base": 12834,
-   "depart": "2027-04-13",
-   "first": "2026-12-14"
-  },
   {
    "trip": "TPE-FUK|2027-01-05|2027-01-10",
    "price": 6174,
