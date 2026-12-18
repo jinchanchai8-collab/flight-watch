@@ -94,6 +94,16 @@
    "cut": 0.48,
    "real": 1,
    "normal": 1
+  },
+  "TPE-FUK": {
+   "cut": 0.45,
+   "real": 0,
+   "normal": 0
+  },
+  "TPE-JKT": {
+   "cut": 0.45,
+   "real": 0,
+   "normal": 0
   }
  },
  "candidates": [
