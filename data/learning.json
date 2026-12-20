@@ -106,5 +106,13 @@
    "normal": 1
   }
  },
- "candidates": []
+ "candidates": [
+  {
+   "trip": "TPE-SGN|2027-02-21|2027-03-01",
+   "price": 8243,
+   "base": 19530,
+   "depart": "2027-02-21",
+   "first": "2026-12-20"
+  }
+ ]
 }
