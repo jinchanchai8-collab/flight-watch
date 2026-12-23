@@ -21,9 +21,9 @@
    "normal": 2
   },
   "TPE-SGN": {
-   "cut": 0.53,
+   "cut": 0.58,
    "real": 1,
-   "normal": 2
+   "normal": 3
   },
   "TPE-MNL": {
    "cut": 0.5,
@@ -106,13 +106,5 @@
    "normal": 1
   }
  },
- "candidates": [
-  {
-   "trip": "TPE-SGN|2027-02-21|2027-03-01",
-   "price": 8243,
-   "base": 19530,
-   "depart": "2027-02-21",
-   "first": "2026-12-20"
-  }
- ]
+ "candidates": []
 }
