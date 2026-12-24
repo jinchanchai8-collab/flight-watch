@@ -106,5 +106,13 @@
    "normal": 1
   }
  },
- "candidates": []
+ "candidates": [
+  {
+   "trip": "TPE-DAD|2027-02-20|2027-02-27",
+   "price": 8580,
+   "base": 20411,
+   "depart": "2027-02-20",
+   "first": "2026-12-25"
+  }
+ ]
 }
