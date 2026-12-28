@@ -36,9 +36,9 @@
    "normal": 2
   },
   "TPE-DAD": {
-   "cut": 0.5,
+   "cut": 0.55,
    "real": 0,
-   "normal": 1
+   "normal": 2
   },
   "KHH-HAN": {
    "cut": 0.53,
@@ -106,13 +106,5 @@
    "normal": 1
   }
  },
- "candidates": [
-  {
-   "trip": "TPE-DAD|2027-02-20|2027-02-27",
-   "price": 8580,
-   "base": 20411,
-   "depart": "2027-02-20",
-   "first": "2026-12-25"
-  }
- ]
+ "candidates": []
 }
