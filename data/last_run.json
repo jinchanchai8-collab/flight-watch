@@ -1,9 +1,9 @@
 {
- "at": "2026-12-29T06:00+08:00",
- "mode": "alert",
+ "at": "2026-12-29T08:01+08:00",
+ "mode": "daily",
  "auto": true,
- "fares": 357,
- "transfer_fares": 132,
+ "fares": 360,
+ "transfer_fares": 133,
  "transfer_feasible": 7,
  "transfer_pushed": 0,
  "transfer_ranked": 0,
@@ -12,7 +12,7 @@
   "under_0h": 1,
   "0-1h": 10,
   "1-2h": 47,
-  "2-3h": 55,
+  "2-3h": 56,
   "3-5h": 19,
   "5-8h": 0,
   "8-12h": 0,
@@ -20,10 +20,12 @@
  },
  "business_fares": 2,
  "ranked": 15,
- "pushed": 0,
+ "pushed": 8,
  "business_errors": 0,
- "holiday_picks": 0,
+ "holiday_picks": 2,
  "errors": [
   "RSS www.secretflying.com: not well-formed (invalid token): line 8, column 42"
- ]
+ ],
+ "line_sent": true,
+ "line_format": "flex"
 }
