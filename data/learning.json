@@ -106,5 +106,13 @@
    "normal": 1
   }
  },
- "candidates": []
+ "candidates": [
+  {
+   "trip": "TPE-PQC|2027-02-08|2027-02-15",
+   "price": 8815,
+   "base": 28753,
+   "depart": "2027-02-08",
+   "first": "2026-12-31"
+  }
+ ]
 }
